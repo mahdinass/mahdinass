@@ -1,141 +1,91 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Mahdi Nasser — Applied AI and Engineering"/>
+</p>
 
-<img src="assets/hero.svg" width="100%" alt="Mahdi Nasser — Applied AI and Engineering. From physical systems to learning systems."/>
+I build and evaluate AI systems for robotics, vision and biomedical signals. I’m pursuing an **M.Sc. in Cybernetics & Applied AI** at the University of Stavanger, after a bachelor’s in **Electronics & Automation**.
 
-<!-- One subtle animation up front. Two colors keep it readable in GitHub light/dark mode. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1050&amp;color=78DCD0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=54&amp;lines=Building+AI+systems+that+go+beyond+prediction;Deep+learning+%7C+LLMs+%7C+Agents+%7C+RL;From+physical+systems+to+learning+systems">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1050&amp;color=117D89&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=54&amp;lines=Building+AI+systems+that+go+beyond+prediction;Deep+learning+%7C+LLMs+%7C+Agents+%7C+RL;From+physical+systems+to+learning+systems" width="100%" alt="Animated typing: building AI systems, deep learning, LLMs, agents, RL and engineering.">
-</picture>
+[Projects](#projects) · [Experience](#experience) · [Current work](#current-work) · [LinkedIn](https://www.linkedin.com/in/mahdi-nasser-aa6a0525a/) · [Email](mailto:mbnasser60@gmail.com)
 
-[**Projects**](#projects) · [**Currently building**](#-on-the-workbench) · [**How I think**](#-from-a-model-to-a-useful-system) · [**Say hello**](#-lets-connect)
+## Featured project · Creature Forge
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahdi-nasser-aa6a0525a/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-167d89?style=flat-square&logo=gmail&logoColor=white)](mailto:mbnasser60@gmail.com)
-![Location](https://img.shields.io/badge/Based_in-Norway-34495e?style=flat-square)
+**Can an AI agent figure out why a robot fails and propose a redesign?** I built a MuJoCo lab where NVIDIA Nemotron investigates failures, requests physics experiments and proposes changes for simulation to test.
 
-</div>
+**0/8 → 8/8 push tests passed** in one recorded demo, with separate test seeds for the original robot and the redesign.
 
-## Hey, I'm Mahdi 👋
-
-**I like building AI systems that do more than just make predictions.**
-
-I'm pursuing an **M.Sc. in Cybernetics & Applied AI** at the University of Stavanger, with a bachelor's background in **Electronics & Automation**.
-
-I started with control systems, embedded electronics, motors and sensors. Somewhere along the way, I became fascinated by how machines **learn, reason and make decisions**.
-
-These days I spend a lot of time exploring **deep learning, computer vision, LLM agents and reinforcement learning**. My favorite part isn't just getting something to work — it's finding out *why* it works, where it breaks, and what would make it better.
-
-<details>
-<summary><strong>💬 A little more about how I got here</strong></summary>
-
-<br/>
-
-I used to spend my time tuning controllers and debugging physical systems. Now I also build learning systems — and debug models that can be confidently wrong.
-
-I like projects that force me to go beyond calling an API: implement the underlying methods, question the evaluation, and connect the output to something meaningful.
-
-</details>
-
-## Projects
-
-[Projects by topic](#projects-by-topic) · [All GitHub repositories](https://github.com/mahdinass?tab=repositories)
-
-### Featured project
-
-**Creature Forge** brings together my background in physical systems and my work on AI agents. I built a MuJoCo lab where NVIDIA Nemotron investigates robot failures, requests physics experiments and proposes design changes that are tested in simulation. In the recorded demo, the original design passed **0/8** push tests and the accepted redesign passed **8/8** on a separate set of seeds.
+[Watch the demo](https://youtu.be/hPY-_cK5Oow) · [Explore the code](https://github.com/mahdinass/Creature-Forge) · [Evaluation details](https://github.com/mahdinass/Creature-Forge#what-was-demonstrated-and-how-strongly)
 
 <p align="center">
-  <a href="https://github.com/mahdinass/Creature-Forge">
-    <img src="https://raw.githubusercontent.com/mahdinass/Creature-Forge/main/docs/assets/before-after-hero.jpg" width="78%" alt="Creature Forge in MuJoCo, showing the original robot and the redesigned version tested in simulation."/>
+  <a href="https://youtu.be/hPY-_cK5Oow">
+    <img src="https://raw.githubusercontent.com/mahdinass/Creature-Forge/main/docs/assets/before-after-hero.jpg" width="100%" alt="Watch the Creature Forge demo, showing the original and redesigned robots in MuJoCo."/>
   </a>
 </p>
 
-[Repository](https://github.com/mahdinass/Creature-Forge) · [Recorded demo](https://youtu.be/hPY-_cK5Oow) · [Evaluation details](https://github.com/mahdinass/Creature-Forge#what-was-demonstrated-and-how-strongly)
+## Projects
 
-### Projects by topic
+Open a topic to explore the portfolio. [View all GitHub repositories](https://github.com/mahdinass?tab=repositories).
 
 <details open>
 <summary><strong>Medical imaging &amp; biomedical signals</strong></summary>
 
-- **[MRI Slice Inpainting](https://github.com/mahdinass/mri-inpainting)** · *ELE640 individual project*. Reconstructed simulated missing regions in 2D T1-weighted MRI slices. Supervised refinement of an attention U-Net generator reduced masked MAE by **9.2%** on the same validation split.
-- **[Dementia Group Classification from EEG](https://github.com/mahdinass/eeg-dementia-classification)** · *ELE640 individual project*. Compared spectral, wavelet and spatial covariance features from resting-state EEG. A linear SVM using spatial covariance reached **0.662 subject-level macro-F1** in grouped cross-validation on 88 participants.
-- **[Explainable Stroke Outcome Prediction](https://github.com/mahdinass/ELE630-Stroke-XAI-Public)** · *ELE630 team research*. Co-developed models for 90-day stroke outcomes using admission CT and clinical features. Evaluated Grad-CAM and HiResCAM against matched random perturbations. The clinical-only baseline had the highest AUROC on the **28-patient internal holdout**. [Held-out results](https://github.com/mahdinass/ELE630-Stroke-XAI-Public#results-development-versus-final-internal-test).
+- **[MRI Slice Inpainting](https://github.com/mahdinass/mri-inpainting)**  
+  Reconstructed simulated gaps in T1-weighted MRI slices. Refining the generator lowered error inside the mask by **9.2%** on the same validation split.
+- **[Dementia Group Classification from EEG](https://github.com/mahdinass/eeg-dementia-classification)**  
+  Compared resting-state EEG features. A linear SVM using spatial covariance reached **0.662 macro-F1** in grouped cross-validation across 88 participants.
+- **[Explainable Stroke Outcome Prediction](https://github.com/mahdinass/ELE630-Stroke-XAI-Public)**  
+  Co-developed CT and clinical models for 90-day outcomes. The **clinical-only baseline had the highest AUROC** on the 28-patient internal holdout. [Results](https://github.com/mahdinass/ELE630-Stroke-XAI-Public#results-development-versus-final-internal-test)
 
 </details>
 
 <details>
 <summary><strong>Robotics &amp; computer vision</strong></summary>
 
-- **[Creature Forge](https://github.com/mahdinass/Creature-Forge)**. LLM-guided robot failure analysis and redesign, evaluated in MuJoCo. [Featured case study](#featured-project).
-- **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)** · *Nordic AI Cup 2026*. Built the perception and camera-control pipeline for our team entry using YOLO11s, DINOv2 and full-frame tracking. After retraining with domain randomization, proposals matching annotated targets at IoU ≥ 0.50 rose from **3/14 to 13/14** in an offline diagnostic replay. [Pipeline diagram](https://github.com/mahdinass/Drone-Flyby-Active-Vision#from-pixels-to-the-next-view).
+- **[Creature Forge](https://github.com/mahdinass/Creature-Forge)**  
+  LLM-guided robot failure analysis and redesign in MuJoCo.
+- **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)**  
+  Built perception and camera control for our Nordic AI Cup entry. After retraining, matching detections rose from **3/14 to 13/14** in an offline replay at IoU ≥ 0.50. [Pipeline](https://github.com/mahdinass/Drone-Flyby-Active-Vision#from-pixels-to-the-next-view)
 
 </details>
 
 <details>
 <summary><strong>Agents &amp; LLMs</strong></summary>
 
-- **[MusicCRS](https://github.com/mahdinass/MusicCRS)** · *Conversational AI & recommender systems*. Built a music-discovery workspace with catalog-grounded search, listening-context and feedback-aware ranking, and natural-language playlist controls. An optional, bounded LLM planner uses validated Python tools for state changes; preferences are only persisted with explicit approval. [Architecture](https://github.com/mahdinass/MusicCRS/blob/main/docs/architecture.md).
-- **[Decoder-Only Transformer LLM](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone)** · *Deep learning fundamentals*. Built a character-level Transformer in PyTorch with causal attention, RMSNorm, KV caching, multiple decoding strategies and reproducible evaluations. Tested it against baselines instead of just showing generated samples. [Model architecture](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone/blob/main/docs/ARCHITECTURE.md).
-- **[FakeTT — Multimodal Misinformation Detection](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research)** · *Multimodal LLMs & evaluation*. Led the text-classifier baseline and data-quality audits; worked with teammates on System 2 and developed the selected Prompt C + dynamic five-shot strategy. Fake-news recall rose from **66.7% to 75.0%** on a 74-video test split, with precision trade-offs clearly documented. [Results and ablations](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research#recorded-test-results).
+- **[MusicCRS](https://github.com/mahdinass/MusicCRS)**  
+  Built a recommender with catalog-grounded search, feedback-aware ranking and natural-language playlist controls. [Architecture](https://github.com/mahdinass/MusicCRS/blob/main/docs/architecture.md)
+- **[Decoder-Only Transformer LLM](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone)**  
+  Built a character-level Transformer in PyTorch with causal attention, RMSNorm and KV caching. [Model architecture](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone/blob/main/docs/ARCHITECTURE.md)
+- **[FakeTT · Multimodal Misinformation Detection](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research)**  
+  Led text baselines and data audits, and developed a few-shot strategy that raised fake-news recall from **66.7% to 75.0%** on a 74-video test split. [Results and trade-offs](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research#recorded-test-results)
 
 </details>
 
 <details>
-<summary><strong>RL &amp; Optimization</strong></summary>
+<summary><strong>Reinforcement learning &amp; optimization</strong></summary>
 
-- **[Scaling Deep RL](https://github.com/mahdinass/ele680-scaling-drl)** · *Soft Actor-Critic · team research*. Compared **8 network architectures** across **24 one-million-step HalfCheetah-v5 runs** (three seeds each), isolating width, depth, normalization and residual connections. Published reproducible analysis and limitations, without claiming a general scaling law. [Results](https://github.com/mahdinass/ele680-scaling-drl#results-at-a-glance).
-- **[BatterySwapAI 2026](https://github.com/rabrie10/BatterySwapAI2026-MR)** · *Predictive maintenance & optimization*. **Top 5** in a two-person competition team. Modelled stochastic battery degradation using ~8M IoT measurements, then connected failure-risk predictions to scheduling and route optimization. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md).
+- **[Scaling Deep RL](https://github.com/mahdinass/ele680-scaling-drl)**  
+  Compared **8 Soft Actor-Critic network architectures across 24 runs** on HalfCheetah-v5. [Results](https://github.com/mahdinass/ele680-scaling-drl#results-at-a-glance)
+- **[BatterySwapAI 2026](https://github.com/rabrie10/BatterySwapAI2026-MR)**  
+  Finished **top 5** as a two-person team. Modelled battery degradation from about 8 million IoT measurements and used failure-risk predictions for scheduling and routing. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md)
 
 </details>
 
-## 🧪 On the workbench
+## Experience
 
-*Projects still in development or not yet released publicly.*
+- **Lyse Energi · AI & Data Science Intern**  
+  Built an electricity forecasting and energy insights prototype using a feature pipeline with approximately **2.7 billion hourly records**.
+- **Petoro · AI & Digitalisation Intern**  
+  Built a Python pipeline that extracted structured operational data from drilling-plan PDFs using document layout, geometry and image processing.
 
 <details>
-<summary><strong>🧩 PEIS — An agent that investigates evidence, not just retrieves it</strong></summary>
+<summary><strong>Tools I use</strong></summary>
 
-<br/>
-
-Building a provenance-aware AI system that can search technical evidence, investigate claims across sources, notice contradictions and report when the evidence is insufficient.
-
-**Exploring:** Agentic reasoning · retrieval · structured memory · evidence verification · context-efficient LLM workflows.
-
-**Status:** In active development. Public repository to follow.
+- **ML:** PyTorch, scikit-learn, Transformers, Hugging Face, OpenCV
+- **Data:** NumPy, Pandas, PySpark, Databricks
+- **Engineering:** Python, C/C++, MATLAB/Simulink
 
 </details>
 
-## ⚙️ From a model to a useful system
+## Current work
 
-<img src="assets/approach.svg" width="100%" alt="Data and signals → Models → Evaluation → Real decisions"/>
+**PEIS** is an evidence-investigation agent in development. It traces claims back to technical sources, flags contradictions and reports when the available evidence is insufficient.
 
-I care about the full loop. A better metric is only interesting if it survives a meaningful evaluation — and a great model is even more interesting when it helps someone make a better decision.
-
-That mindset comes partly from building physical systems, where the real world doesn't care how convincing a simulation looks.
-
-## 🏭 AI outside the classroom
-
-- **Lyse Energi · AI & Data Science Intern:** Built an electricity-forecasting and energy-insight proof of concept. Worked with a feature pipeline containing approximately **2.7 billion hourly records**, combining ML forecasts with peak, capacity and customer-cost analysis.
-- **Petoro · AI & Digitalisation Intern:** Developed a Python pipeline to turn complex drilling-plan PDFs into structured operational data, using document layout, geometry and image processing.
-
-<details>
-<summary><strong>🛠️ Technologies I keep reaching for</strong></summary>
-
-<br/>
-
-**ML & AI:** PyTorch, scikit-learn, Transformers, Hugging Face, time-series modelling, information retrieval, LLM tooling.
-
-**Data & engineering:** Python, NumPy, Pandas, PySpark, Databricks, OpenCV, C/C++, MATLAB/Simulink.
-
-**Things I enjoy working on:** Agents with verifiable reasoning, deep-learning architectures, reinforcement learning, evaluation that exposes failure modes, and ML for physical systems.
-
-</details>
-
-## 🤝 Let's connect
-
-If you're working on an interesting AI/ML problem, have a research idea, or want to compare notes on an experiment that didn't behave as expected, I'd love to hear about it.
-
-**[LinkedIn](https://www.linkedin.com/in/mahdi-nasser-aa6a0525a/)** · **[Email](mailto:mbnasser60@gmail.com)**
-
-<sub>📍 Norway · M.Sc. expected 2027 · This page is a work in progress, just like the projects.</sub>
+I’m interested in how models behave when they leave the notebook, from testing a robot under new conditions to checking whether a medical model beats a simple baseline.
