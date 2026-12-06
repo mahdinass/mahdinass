@@ -52,6 +52,8 @@ I like projects that force me to go beyond calling an API: implement the underly
 | 🤖 | **[Creature Forge](https://github.com/mahdinass/Creature-Forge)** · *Physical AI & LLM agents* | Built a MuJoCo robotics lab where NVIDIA Nemotron investigates failures, requests physics experiments and proposes bounded redesigns. Independent simulation verifies changes. In one live demo, an accepted redesign went from **0/8 to 8/8** push tests on separate seed panels. [Demo](https://youtu.be/hPY-_cK5Oow) · [Evidence](https://github.com/mahdinass/Creature-Forge#what-was-demonstrated-and-how-strongly). |
 | 🚁 | **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)** · *Active vision · Nordic AI Cup 2026* | Built the perception and camera-control pipeline for our team entry using YOLO11s, DINOv2 and full-frame tracking. After retraining with domain randomization, proposals matching annotated targets at IoU ≥ 0.50 rose from **3/14 to 13/14** in an offline diagnostic replay. |
 | 🩻 | **[Explainable Stroke Outcome Prediction](https://github.com/mahdinass/ELE630-Stroke-XAI-Public)** · *3D medical imaging · ELE630 team research* | Co-developed models for 90-day stroke outcomes using admission CT and clinical features. Evaluated Grad-CAM and HiResCAM against matched random perturbations. The clinical-only baseline had the highest AUROC on the **28-patient internal holdout**. |
+| 🧠 | **[MRI Slice Inpainting](https://github.com/mahdinass/mri-inpainting)** · *Medical imaging · ELE640 individual project* | Reconstructed simulated missing regions in 2D T1-weighted MRI slices. Supervised refinement of an attention U-Net generator reduced MAE inside the mask by **9.2%** on the same validation split. |
+| 📈 | **[Dementia Group Classification from EEG](https://github.com/mahdinass/eeg-dementia-classification)** · *EEG signal processing · ELE640 individual project* | Compared resting-state EEG representations for Alzheimer’s disease, frontotemporal dementia and healthy controls. A linear SVM using spatial covariance reached **0.662 subject-level macro-F1** in grouped cross-validation on 88 participants. |
 
 ### Browse by topic
 
@@ -70,6 +72,8 @@ I like projects that force me to go beyond calling an API: implement the underly
 
 - **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)**. Aerial object detection with active camera control. [Pipeline diagram](https://github.com/mahdinass/Drone-Flyby-Active-Vision#from-pixels-to-the-next-view).
 - **[ELE630 Stroke XAI](https://github.com/mahdinass/ELE630-Stroke-XAI-Public)**. 3D CT modelling, explanation methods and a clinical baseline. [Held-out results](https://github.com/mahdinass/ELE630-Stroke-XAI-Public#results-development-versus-final-internal-test).
+- **[MRI Slice Inpainting](https://github.com/mahdinass/mri-inpainting)**. Compared a convolutional autoencoder, an attention U-Net and adversarial training for masked MRI reconstruction.
+- **[Dementia Group Classification from EEG](https://github.com/mahdinass/eeg-dementia-classification)**. Compared spectral, wavelet and spatial covariance features from resting-state EEG.
 
 </details>
 
