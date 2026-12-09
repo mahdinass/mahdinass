@@ -6,9 +6,9 @@ I build **AI agents and LLM systems that can be checked**, not just demoed: agen
 
 [Now building](#now-building) · [Featured](#featured-creature-forge) · [Experience](#experience) · [All projects](#projects) · [LinkedIn](https://www.linkedin.com/in/mahdi-nasser-aa6a0525a/)
 
-| **35** | **160+** | **0/8 → 8/8** | **2.7B** | **Top 5** |
+| **−54%** | **−61%** | **0/8 → 8/8** | **3/14 → 13/14** | **Top 5** |
 |:---:|:---:|:---:|:---:|:---:|
-| MCP tools in HypoTrek | agent sessions in preregistered benchmarks | robot push tests after an agent's redesign | hourly smart-meter rows in my Lyse pipeline | BatterySwapAI 2026 (team of two) |
+| daily peak-load error at Lyse, on 2.7B hourly meter rows | agent context in PEIS, from ~24k to 9.4k tokens | robot push tests after an agent's redesign | drone detections after retraining my perception pipeline | BatterySwapAI 2026 (team of two) |
 
 ## Now building
 
@@ -27,6 +27,7 @@ I build **AI agents and LLM systems that can be checked**, not just demoed: agen
 
 - **~21,000 lines of typed Python**, 66 test files, strict mypy, **31 architecture decision records**, CI on Windows and Linux.
 - **Bounded agent** with read-only tools (`search_knowledge`, `retrieve_evidence`, `inspect_claim`) behind a quota-aware inference router. In the live smoke test, **18 of 18 cited passages were correct**.
+- **Lean agent context:** cut the context per question from ~24,000 tokens, where the agent broke down, to **9,364 at most (7.8k median)**, answering in 3 to 6 tool steps.
 - **Offline retrieval with provenance:** BM25, with optional ONNX embeddings. Private data never leaves the machine by default.
 - I built an automatic claim verifier in preregistered experiments. It **failed the held-out tests, so v1.0 ships without it** and marks every automatic judgement as unconfirmed.
 
@@ -48,10 +49,20 @@ I build **AI agents and LLM systems that can be checked**, not just demoed: agen
 
 ## Experience
 
-- **Lyse · AI & Data Science (summer 2026)**  
-  Built an end-to-end proof of concept in Databricks for electricity forecasting and customer insights, on an audited dataset of **2.7 billion hourly rows from 93,935 meters**. Presented it to the team and leadership, and spoke on stage at **ONS 2026**.
-- **Petoro · AI & Digitalisation (2025 - 2026)**  
-  Built a 15-step Python pipeline that extracts structured operational data from drilling-plan PDFs using layout, geometry and image processing, with **over 95% extraction accuracy** within the evaluated document format.
+### Lyse · AI & Data Science, summer 2026
+Built Alviss alone, an end-to-end proof of concept in Databricks that turns smart-meter data into forecasts, cost estimates and customer recommendations.
+
+- **Data:** audited **2.7 billion hourly rows from 93,935 meters**, joined with weather (MET Frost API), spot prices, grid tariffs and calendars. Final audit: 320 checks passed, 0 failed.
+- **Models:** baselines first, then a global gradient-boosted model in Spark ML (**−15.7% WAPE** against the best baseline). Split the problem into separate heads for daily energy, peak size, peak timing and capacity, which cut **daily peak error by 54%** and lifted the exact capacity tier hit rate from **74% to 91%**.
+- **Customer value:** a deterministic cost engine kept outside the model, so price rules change without retraining, plus anomaly detection and what-if scenarios such as shifting load or dropping a capacity tier. Monthly cost error fell **29%**.
+- **Talks:** presented Alviss to the team and leadership as a commercial case, and spoke on stage at **ONS 2026** ("The Art of Powering AI").
+
+### Petoro · AI & Digitalisation, 2025 - 2026 (part-time)
+Digitalised drilling plans so they can be compared and analysed over time.
+
+- **Pipeline:** a deterministic 15-step Python pipeline that reads drilling-plan PDFs through text, colour, shape and symbol detection plus layout geometry (OpenCV), with **over 95% extraction accuracy** within the evaluated document format.
+- **Workflow:** PDFs in SharePoint run through the pipeline on demand or nightly, into Excel and Power BI. Chose rules over ML on purpose, since fixed layouts made reproducibility and traceability the priority.
+- **Talks:** gave "Coffee in the Cloud: AI in practice" to the whole company, presented my results company-wide, and pitched the business value of the role to leadership.
 
 ## Projects
 
@@ -93,10 +104,16 @@ I build **AI agents and LLM systems that can be checked**, not just demoed: agen
 </details>
 
 <details>
-<summary><strong>Reinforcement learning &amp; optimization</strong></summary>
+<summary><strong>Machine learning &amp; forecasting</strong></summary>
 
 - **[BatterySwapAI 2026](https://github.com/rabrie10/BatterySwapAI2026-MR)**  
-  **Top 5** as a two-person team. I built the battery lifetime model (Wiener process) and the CP-SAT scheduling layer; failure-risk prediction reached **0.98 ROC-AUC**. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md)
+  **Top 5** as a two-person team. Modelled battery degradation from IoT data with a stochastic lifetime model (Wiener process), predicted failure risk at **0.98 ROC-AUC**, and fed the risk scores into CP-SAT scheduling. I built the lifetime model and the scheduling layer. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md)
+
+</details>
+
+<details>
+<summary><strong>Reinforcement learning</strong></summary>
+
 - **[Scaling Deep RL](https://github.com/mahdinass/ele680-scaling-drl)**  
   **24 Soft Actor-Critic runs of 1M steps each** on HalfCheetah-v5, testing width, depth, normalization and residual connections. [Results](https://github.com/mahdinass/ele680-scaling-drl#results-at-a-glance)
 
