@@ -55,7 +55,7 @@ Built Alviss alone, an end-to-end proof of concept in Databricks that turns smar
 - **Data:** audited **2.7 billion hourly rows from 93,935 meters**, joined with weather (MET Frost API), spot prices, grid tariffs and calendars. Final audit: 320 checks passed, 0 failed.
 - **Models:** baselines first, then a global gradient-boosted model in Spark ML (**−15.7% WAPE** against the best baseline). Split the problem into separate heads for daily energy, peak size, peak timing and capacity, which cut **daily peak error by 54%** and lifted the exact capacity tier hit rate from **74% to 91%**.
 - **Customer value:** a deterministic cost engine kept outside the model, so price rules change without retraining, plus anomaly detection and what-if scenarios such as shifting load or dropping a capacity tier. Monthly cost error fell **29%**.
-- **Talks:** presented Alviss to the team and leadership as a commercial case, and spoke on stage at **ONS 2026** ("The Art of Powering AI").
+- **Talks:** presented Alviss to the team and leadership as a commercial case, and spoke on stage at **ONS 2026**.
 
 ### Petoro · AI & Digitalisation, 2025 - 2026 (part-time)
 Digitalised drilling plans so they can be compared and analysed over time.
@@ -69,33 +69,33 @@ Digitalised drilling plans so they can be compared and analysed over time.
 [View all repositories](https://github.com/mahdinass?tab=repositories)
 
 <details open>
-<summary><strong>Agents &amp; LLMs</strong></summary>
+<summary><strong>AI agents &amp; tool use (MCP, A2A, LLM agents)</strong></summary>
 
 - **[HypoTrek](https://github.com/mahdinass/hypotrek)** · MCP and A2A lab where coding agents run auditable ML experiments.
 - **[PEIS](https://github.com/mahdinass/personal-evidence-intelligence)** · Evidence base with a bounded, citation-checked agent.
 - **[Creature Forge](https://github.com/mahdinass/Creature-Forge)** · LLM agent that diagnoses robot failures and proposes redesigns in MuJoCo.
 - **[MusicCRS](https://github.com/mahdinass/MusicCRS)**  
   Conversational music recommender with catalog-grounded search over **47,071 tracks**, feedback-aware ranking and natural-language playlist editing. **530 backend tests.** [Architecture](https://github.com/mahdinass/MusicCRS/blob/main/docs/architecture.md)
-- **[FakeTT · Multimodal Misinformation Detection](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research)**  
-  Developed a dynamic few-shot strategy that raised fake-news recall from **66.7% to 75.0%** on a 74-video test split. [Results and trade-offs](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research#recorded-test-results)
+
+</details>
+
+<details>
+<summary><strong>LLMs &amp; generative AI</strong></summary>
+
 - **[Decoder-Only Transformer](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone)**  
   Character-level Transformer from scratch in PyTorch with causal attention, RMSNorm and KV caching. [Model architecture](https://github.com/mahdinass/Decoder-Only-Transformer-LLM-standalone/blob/main/docs/ARCHITECTURE.md)
-
-</details>
-
-<details>
-<summary><strong>Computer vision &amp; robotics</strong></summary>
-
-- **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)**  
-  Built perception and camera control for our Nordic AI Cup 2026 entry (YOLO11s, DINOv2, tracking). After retraining, matching detections rose from **3/14 to 13/14** in an offline replay at IoU ≥ 0.50. [Pipeline](https://github.com/mahdinass/Drone-Flyby-Active-Vision#from-pixels-to-the-next-view)
-
-</details>
-
-<details>
-<summary><strong>Medical imaging &amp; biomedical signals</strong></summary>
-
+- **[FakeTT · Multimodal Misinformation Detection](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research)**  
+  Developed a dynamic few-shot strategy that raised fake-news recall from **66.7% to 75.0%** on a 74-video test split. [Results and trade-offs](https://github.com/mahdinass/FakeTT-Multimodal-LLM-Research#recorded-test-results)
 - **[MRI Slice Inpainting](https://github.com/mahdinass/mri-inpainting)**  
-  Attention U-Net and GAN on 15,120 slices. Refining the generator lowered error inside the mask by **9.2%**.
+  Generative reconstruction of missing MRI regions with an attention U-Net and GAN, trained on 15,120 slices. Refining the generator lowered error inside the mask by **9.2%**.
+
+</details>
+
+<details>
+<summary><strong>Machine learning &amp; prediction</strong></summary>
+
+- **[BatterySwapAI 2026](https://github.com/rabrie10/BatterySwapAI2026-MR)**  
+  **Top 5** as a two-person team. Modelled battery degradation from IoT data with a stochastic lifetime model (Wiener process), predicted failure risk at **0.98 ROC-AUC**, and fed the risk scores into CP-SAT scheduling. I built the lifetime model and the scheduling layer. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md)
 - **[Dementia Classification from EEG](https://github.com/mahdinass/eeg-dementia-classification)**  
   Riemannian covariance features reached **0.662 macro-F1** against 0.560 for spectral features, across 88 participants.
 - **[Explainable Stroke Outcome Prediction](https://github.com/mahdinass/ELE630-Stroke-XAI-Public)**  
@@ -104,16 +104,10 @@ Digitalised drilling plans so they can be compared and analysed over time.
 </details>
 
 <details>
-<summary><strong>Machine learning &amp; forecasting</strong></summary>
+<summary><strong>Computer vision &amp; reinforcement learning</strong></summary>
 
-- **[BatterySwapAI 2026](https://github.com/rabrie10/BatterySwapAI2026-MR)**  
-  **Top 5** as a two-person team. Modelled battery degradation from IoT data with a stochastic lifetime model (Wiener process), predicted failure risk at **0.98 ROC-AUC**, and fed the risk scores into CP-SAT scheduling. I built the lifetime model and the scheduling layer. [Case study](https://github.com/rabrie10/BatterySwapAI2026-MR/blob/main/docs/CASE_STUDY.md)
-
-</details>
-
-<details>
-<summary><strong>Reinforcement learning</strong></summary>
-
+- **[Drone Flyby](https://github.com/mahdinass/Drone-Flyby-Active-Vision)**  
+  Built perception and camera control for our Nordic AI Cup 2026 entry (YOLO11s, DINOv2, tracking). After retraining, matching detections rose from **3/14 to 13/14** in an offline replay at IoU ≥ 0.50. [Pipeline](https://github.com/mahdinass/Drone-Flyby-Active-Vision#from-pixels-to-the-next-view)
 - **[Scaling Deep RL](https://github.com/mahdinass/ele680-scaling-drl)**  
   **24 Soft Actor-Critic runs of 1M steps each** on HalfCheetah-v5, testing width, depth, normalization and residual connections. [Results](https://github.com/mahdinass/ele680-scaling-drl#results-at-a-glance)
 
